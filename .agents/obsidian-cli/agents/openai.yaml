@@ -1,0 +1,6 @@
+interface:
+  display_name: "Obsidian CLI"
+  short_description: "Manage Obsidian vaults from the command line"
+  icon_small: "./assets/obsidian-cli-small.svg"
+  icon_large: "./assets/obsidian-cli.png"
+  default_prompt: "Use $obsidian-cli to read, search, or update my Obsidian vault from the command line."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Obsidian Bases"
+  short_description: "Build Obsidian Bases views and formulas"
+  icon_small: "./assets/obsidian-bases-small.svg"
+  icon_large: "./assets/obsidian-bases.png"
+  default_prompt: "Use $obsidian-bases to create or edit an Obsidian .base file with filters, views, formulas, and summaries."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Obsidian JSON Canvas"
+  short_description: "Create Obsidian Canvas maps and flowcharts"
+  icon_small: "./assets/obsidian-json-canvas-small.svg"
+  icon_large: "./assets/obsidian-json-canvas.png"
+  default_prompt: "Use $obsidian-json-canvas to create or edit an Obsidian .canvas file with nodes, groups, and connections."
